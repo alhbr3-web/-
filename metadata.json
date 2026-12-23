@@ -1,0 +1,6 @@
+{
+  "name": "عـلّـمـنـي الـقـرآن",
+  "description": "القرآن الكريم والأذكار والأدعية — اقرأ • تدبّر • اذكر الله. تطبيق إسلامي شامل يعمل دون إنترنت مع المصحف العثماني والتفسير والأذكار والأدعية والمسبحة والتلاوات ومواقيت الصلاة والقبلة والختمة.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

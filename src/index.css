@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --surface-canvas: #FAF8F3;
+    --surface-card: #FFFFFF;
+    --surface-subtle: #F2EFE7;
+    --text-primary: #1A2421;
+    --text-secondary: #4D5E57;
+    --text-muted: #6E7E77;
+    --brand-emerald: #0E3B2E;
+    --brand-emerald-hover: #14503E;
+    --brand-gold: #B8924A;
+    --brand-gold-soft: #E9DEC7;
+    --border-hairline: #E5E0D5;
+  }
+
+  .dark {
+    --surface-canvas: #0D1613;
+    --surface-card: #13201C;
+    --surface-subtle: #1A2B26;
+    --text-primary: #F3EFE6;
+    --text-secondary: #C5CEC9;
+    --text-muted: #93A19B;
+    --brand-emerald: #1B644E;
+    --brand-emerald-hover: #22795E;
+    --brand-gold: #D1B06C;
+    --brand-gold-soft: #3B3322;
+    --border-hairline: #233831;
+  }
+
+  html {
+    font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+  }
+}
+
+/* Authentic Arabic Typography Classes */
+.font-ui {
+  font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+}
+
+.font-quran-amiri {
+  font-family: 'Amiri Quran', 'Amiri', serif;
+  line-height: 2.3;
+}
+
+.font-quran-classic {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  line-height: 2.15;
+}
+
+.font-quran-naskh {
+  font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+  line-height: 2.05;
+}
+
+.font-display {
+  font-family: 'Amiri', serif;
+}
+
+/* Subtle Islamic Geometric Lattice Watermark Background */
+.bg-islamic-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230E3B2E' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 4 L42 22 L60 32 L42 42 L32 60 L22 42 L4 32 L22 22 Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M0 0 L12 12 M64 0 L52 12 M0 64 L12 52 M64 64 L52 52'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark .bg-islamic-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D1B06C' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M32 4 L42 22 L60 32 L42 42 L32 60 L22 42 L4 32 L22 22 Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M0 0 L12 12 M64 0 L52 12 M0 64 L12 52 M64 64 L52 52'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in {
+    animation: none;
+  }
+}
+
+/* Refined Verse Number Frame */
+.ayah-end-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Tajawal', sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.56em;
+  min-width: 1.9em;
+  height: 1.9em;
+  padding: 0 0.25em;
+  margin: 0 0.3em;
+  border-radius: 9999px;
+  border: 1.5px solid #B8924A;
+  color: #0E3B2E;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.dark .ayah-end-mark {
+  border-color: #D1B06C;
+  color: #EBD39D;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 59, 46, 0.18);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(209, 176, 108, 0.22);
+}
